@@ -3,6 +3,7 @@
 
 
 void task_1_1_0();
+void task_1_1_1();
 
 int main(void) {
 	SetConsoleCP(1251);
@@ -13,6 +14,7 @@ int main(void) {
 	do {
 		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 1\033[0m\n\n");
 		printf("0: Задача 1.1.0\n");
+		printf("1: Задача 1.1.1\n");
 		printf("\n");
 		printf("-1: Выход из программы\n\n");
 		printf("Выберите операцию: ");
@@ -22,6 +24,9 @@ int main(void) {
 		switch (item) {
 		case 0:
 			task_1_1_0();
+			break;
+		case 1:
+			task_1_1_1();
 			break;
 		case -1:
 			item = -1;
