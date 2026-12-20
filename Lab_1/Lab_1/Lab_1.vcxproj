@@ -146,6 +146,7 @@
     <ClCompile Include="Task_1_1_3.c" />
     <ClCompile Include="Task_1_1_4.c" />
     <ClCompile Include="Task_1_2_1.c" />
+    <ClCompile Include="Task_1_2_2.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
