@@ -1,0 +1,32 @@
+﻿#include <stdio.h>
+#include <Windows.h>;
+
+
+void task_1_1_0();
+
+int main(void) {
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+
+	int item;
+
+	do {
+		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 1\033[0m\n\n");
+		printf("0: Задача 1.1.0\n");
+		printf("\n");
+		printf("-1: Выход из программы\n\n");
+		printf("Выберите операцию: ");
+		scanf_s("%d", &item);
+		printf("\n\n");
+
+		switch (item) {
+		case 0:
+			task_1_1_0();
+			break;
+		case -1:
+			item = -1;
+			printf("\n\033[1mПрограмма завершила работу\033[0m\n");
+			break;
+		}
+	} while (item != -1);
+}
