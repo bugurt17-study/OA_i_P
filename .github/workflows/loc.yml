@@ -1,0 +1,25 @@
+﻿name: Count Lines of Code
+
+on:
+  push:
+    branches: [ "main", "Lab_1" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  count-loc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install cloc
+        run: sudo apt-get update && sudo apt-get install -y cloc
+
+      - name: Count LOC in C/C++ sources
+        run: |
+          echo "### Реальные строки кода (без пустых и комментариев)" >> "$GITHUB_STEP_SUMMARY"
+          echo '```text' >> "$GITHUB_STEP_SUMMARY"
+          cloc --include-lang="C,C/C++ Header" --exclude-dir=.git,.vs,x64,Debug,Release Lab_1 >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
