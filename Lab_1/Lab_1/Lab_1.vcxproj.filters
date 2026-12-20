@@ -27,5 +27,8 @@
     <ClCompile Include="Task_1_1_2.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="Task_1_1_3.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
