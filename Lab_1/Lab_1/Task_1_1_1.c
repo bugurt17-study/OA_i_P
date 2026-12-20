@@ -3,7 +3,6 @@
 
 
 void task_1_1_1() {
-	printf("\n");
 	printf("Плешаков\n");
 	printf("Евгений\n");
 	printf("Дмитриевич\n");
