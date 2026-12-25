@@ -13,6 +13,7 @@ void task_2_2_1();
 void task_2_2_2();
 void task_2_2_3_s();
 void task_2_2_4();
+void task_2_2_5();
 
 
 int main(void) {
@@ -34,6 +35,7 @@ int main(void) {
 		printf("9: Задача 2.2.2\n");
 		printf("10: Задача 2.2.3*\n");
 		printf("11: Задача 2.2.4\n");
+		printf("12: Задача 2.2.5\n");
 		printf("\n");
 		printf("-1: Выход из программы\n\n");
 		printf("Выберите операцию: ");
@@ -73,6 +75,9 @@ int main(void) {
 			break;
 		case 11:
 			task_2_2_4();
+			break;
+		case 12:
+			task_2_2_5();
 			break;
 		case -1:
 			item = -1;
