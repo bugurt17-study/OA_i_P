@@ -48,5 +48,8 @@
     <ClCompile Include="Task_2_2_3_s.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="Task_2_2_4.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
