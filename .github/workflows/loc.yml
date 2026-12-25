@@ -2,7 +2,7 @@
 
 on:
   push:
-    branches: [ "main", "Lab_1" ]
+    branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
   workflow_dispatch:
@@ -19,7 +19,8 @@ jobs:
 
       - name: Count LOC in C/C++ sources
         run: |
+          targets=(Lab_*)
           echo "### Реальные строки кода (без пустых и комментариев)" >> "$GITHUB_STEP_SUMMARY"
           echo '```text' >> "$GITHUB_STEP_SUMMARY"
-          cloc --include-lang="C,C/C++ Header" --exclude-dir=.git,.vs,x64,Debug,Release Lab_1 >> "$GITHUB_STEP_SUMMARY"
+          cloc --include-lang="C,C/C++ Header" --exclude-dir=.git,.vs,x64,Debug,Release,lectures "${targets[@]}" >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
