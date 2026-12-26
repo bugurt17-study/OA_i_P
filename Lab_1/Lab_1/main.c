@@ -80,7 +80,6 @@ int main(void) {
 			task_1_2_7();
 			break;
 		case -1:
-			item = -1;
 			printf("\n\033[1mПрограмма завершила работу\033[0m\n");
 			break;
 		}
