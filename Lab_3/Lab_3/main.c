@@ -12,7 +12,7 @@ int main(void) {
 	int item;
 
 	do {
-		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 2\033[0m\n\n");
+		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 3\033[0m\n\n");
 		printf("1: Задача 3.1.1\n");
 		printf("\n");
 		printf("-1: Выход из программы\n\n");
