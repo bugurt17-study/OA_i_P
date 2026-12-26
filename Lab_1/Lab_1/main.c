@@ -23,7 +23,7 @@ int main(void) {
 	int item;
 
 	do {
-		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 2\033[0m\n\n");
+		printf("\n\t\t\t\t\t\t\033[1mЛабораторная работа 1\033[0m\n\n");
 		printf("0: Задача 1.1.0\n");
 		printf("1: Задача 1.1.1\n");
 		printf("2: Задача 1.1.2\n");
@@ -80,6 +80,7 @@ int main(void) {
 			task_1_2_7();
 			break;
 		case -1:
+			item = -1;
 			printf("\n\033[1mПрограмма завершила работу\033[0m\n");
 			break;
 		}
