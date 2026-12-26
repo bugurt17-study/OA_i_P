@@ -5,6 +5,7 @@
 void print1_10();
 void print10_1();
 void print50dds();
+void print100_10_while();
 
 
 void task_3_1_1() {
@@ -14,6 +15,7 @@ void task_3_1_1() {
 		printf("1: Вывести числа от 1 до 10\n");
 		printf("2: Вывести числа от 10 до 1\n");
 		printf("3: Вывести 5 первых нечетных чисел начиная с 1\n");
+		printf("11: Вывести числа 100 90 80 ... 10 (через WHILE)\n");
 		printf("\n");
 		printf("0: Выйти из программы\n");
 		scanf_s("%d", &n);
@@ -27,6 +29,9 @@ void task_3_1_1() {
 			break;
 		case 3:
 			print50dds();
+			break;
+		case 11:
+			print100_10_while();
 			break;
 		}
 	} while (n != 0);
@@ -54,5 +59,14 @@ void print50dds() {
 		if (num % 2 != 0) printf("%d ", num);
 		num++;
 	} while (++i < 5);
+	printf("\n");
+}
+
+void print100_10_while() {
+	int i = 100;
+	while (i >= 10) {
+		printf("%d ", i);
+		i -= 10;
+	}
 	printf("\n");
 }
